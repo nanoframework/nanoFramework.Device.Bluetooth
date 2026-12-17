@@ -10,9 +10,9 @@
       },
       "nanoFramework.System.Text": {
         "type": "Direct",
-        "requested": "[2.0.0-preview.50, 2.0.0-preview.50]",
-        "resolved": "2.0.0-preview.50",
-        "contentHash": "jQL+YsTq2Gt8FOXAE78YTbpZ690HDP4Eu8CTA1ds0IhBvMMib07OIWmA5hAL4mmOCeim2HpUmDanQ8p5vHcC5g=="
+        "requested": "[2.0.0-preview.56, 2.0.0-preview.56]",
+        "resolved": "2.0.0-preview.56",
+        "contentHash": "mknqT4mvkpBOEMIqw36i1YVmcdUXqhumZVz+vM2Q2BpkoUoN2T2ObTWCY768k8rZ3ZgJ3EnTxDytdpDBBb7zcg=="
       },
       "nanoFramework.TestFramework": {
         "type": "Direct",
