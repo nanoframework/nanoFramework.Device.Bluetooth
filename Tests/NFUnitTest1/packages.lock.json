@@ -16,9 +16,9 @@
       },
       "nanoFramework.TestFramework": {
         "type": "Direct",
-        "requested": "[4.0.0-preview.74, 4.0.0-preview.74]",
-        "resolved": "4.0.0-preview.74",
-        "contentHash": "7umZqi8hj+8+cDyc/H6CaAA3dwpMeniBxzoawWm9iZvH9nrnWYPSNucYc73PcCAuKlDGGHA1FFxTUudjGgodBg=="
+        "requested": "[4.0.0-preview.78, 4.0.0-preview.78]",
+        "resolved": "4.0.0-preview.78",
+        "contentHash": "PoQ91R3+nevrOuud5StxeuUkWgI6W6mRBNrRBCBMSryaQn1mVi7K+1ic3///I2aITY8TPgW4XA0G/b/SYCSG/A=="
       }
     }
   }
