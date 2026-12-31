@@ -38,7 +38,7 @@
       <HintPath>..\..\packages\nanoFramework.System.Text.2.0.0-preview.58\lib\netnano1.0\nanoFramework.System.Text.dll</HintPath>
     </Reference>
     <Reference Include="nanoFramework.TestFramework, Version=4.0.0.0, Culture=neutral, PublicKeyToken=c07d481e9758c731">
-      <HintPath>..\..\packages\nanoFramework.TestFramework.4.0.0-preview.78\lib\netnano1.0\nanoFramework.TestFramework.dll</HintPath>
+      <HintPath>..\..\packages\nanoFramework.TestFramework.4.0.0-preview.79\lib\netnano1.0\nanoFramework.TestFramework.dll</HintPath>
     </Reference>
   </ItemGroup>
   <ItemGroup>
